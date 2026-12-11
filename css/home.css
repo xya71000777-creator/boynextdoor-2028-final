@@ -302,7 +302,7 @@ body.is-playing .mv { opacity: 1; }
   letter-spacing: 0.32em;
   color: var(--lav-dim);
 }
-.big-date { font-size: clamp(19px, 2.3vw, 38px); line-height: 0.92; letter-spacing: 0.005em; }
+.big-date { font-size: clamp(18px, 1.9vw, 31px); line-height: 0.92; letter-spacing: -0.015em; }
 .big-date {
   font-family: "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
   font-weight: 900;
