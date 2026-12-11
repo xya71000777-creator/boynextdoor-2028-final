@@ -303,6 +303,16 @@ body.is-playing .mv { opacity: 1; }
   color: var(--lav-dim);
 }
 .big-date { font-size: clamp(19px, 2.3vw, 38px); line-height: 0.92; letter-spacing: 0.005em; }
+.big-date {
+  font-family: "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  font-weight: 900;
+  color: var(--paper);
+  -webkit-text-stroke: 2px #06080c;
+  text-shadow: 3px 3px 0 rgba(207,200,245,.92), 7px 7px 0 rgba(0,0,0,.32);
+  letter-spacing: -.01em;
+}
+.big-date::after { display: none; content: none; }
+
 .venue { font-size: clamp(20px, 3vw, 44px); line-height: 0.96; }
 .info-rule { width: 1px; height: clamp(30px, 5vh, 56px); background: var(--border); }
 
